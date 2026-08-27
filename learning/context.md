@@ -4,10 +4,10 @@ This file preserves the current learning context across PCs and Codex sessions. 
 
 ## Current Focus
 
-- Current learning track: Not recorded yet.
-- Current topic: Not recorded yet.
-- Current lesson: Not recorded yet.
-- Current practice: Not recorded yet.
+- Current learning track: Angular.
+- Current topic: Components.
+- Current lesson: Lesson 01 - Components.
+- Current practice: Not started.
 
 ## What I Already Know
 
@@ -30,19 +30,21 @@ This file preserves the current learning context across PCs and Codex sessions. 
 
 ## Current Practice Context
 
-- What I am trying to implement: Not recorded yet.
-- Requirements and constraints: Not recorded yet.
-- Completed: Not recorded yet.
-- Remaining: Not recorded yet.
+- What I am trying to implement: A minimal blank practice area for Lesson 01.
+- Requirements and constraints: Do not implement practices or add later Angular concepts.
+- Completed: Lesson container skeleton and route setup.
+- Remaining: Study the lesson and start Practice 01.
 
 ## Recent Findings
 
-- Not recorded yet.
+- Official docs: https://next.angular.dev/guide/components
 
 ## Next Steps
 
-- Record the active learning track, lesson, and next concrete practice when they are established.
+- Study Lesson 01 and start Practice 01.
 
 ## AI Handoff Notes
 
-- Start by reading `AGENTS.md`, `learning/progress.md`, and this file. Update this file only for meaningful, reusable learning context.
+- Lesson skeleton: `angular-relearn/src/app/lessons/01-components/`.
+- Route: `/lessons/components`.
+- Start by reading `AGENTS.md`, `learning/progress.md`, and this file.
