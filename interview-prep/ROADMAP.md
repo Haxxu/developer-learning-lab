@@ -59,26 +59,52 @@ application foundations are stable; do not learn AWS and Azure concurrently.
 
 ## First Four Weeks
 
-### Week 1 - Angular DI Mental Model
+Use approximately 60% of study time for Angular, 30% for Java Core and Spring
+Boot, and 10% for SQL or backend fundamentals. These are directional ratios,
+not a rigid hourly schedule. Review work may move between days while preserving
+the overall balance.
 
-Prioritize dependency, provider, injector, resolution, injection context,
-`inject()`, and provider scope. Complete the Injection Context exercise and
-perform the first recall reviews.
+### Week 1 - Dependency Injection Across Frameworks
 
-### Week 2 - Components and Runtime Lifecycle
+| Allocation | Focus |
+| --- | --- |
+| Angular - 60% | Dependency, provider, injector resolution, injection context, `inject()`, and provider scope |
+| Java/Spring - 30% | Spring IoC container, constructor injection, bean definitions, and a comparison with Angular DI |
+| SQL/backend - 10% | Object/request lifetime as a backend boundary and why scope matters |
 
-Consolidate component communication, lifecycle hooks, render lifecycle, and
-change detection. Connect explanations to the existing Angular component
-lesson and compare familiar syntax with runtime behavior.
+Compare the shared inversion-of-control goal while keeping implementation terms
+distinct: Angular injector/provider and Spring container/bean. The existing
+Injection Context task remains interview-lane work, not completion of the
+Components lesson.
 
-### Week 3 - Signals and RxJS Boundaries
+### Week 2 - Components, Lifecycle, and Object Design
 
-Practice `signal`, `computed`, and `effect`; then contrast synchronous signal
-state with Observable streams. Include teardown and subscription-management
-failure cases.
+| Allocation | Focus |
+| --- | --- |
+| Angular - 60% | Component communication, lifecycle hooks, render lifecycle, and change detection |
+| Java/Spring - 30% | Java OOP/interfaces plus Spring bean scope and lifecycle |
+| SQL/backend - 10% | Join fundamentals and reading a small relational data flow |
 
-### Week 4 - Forms, HTTP, Router, and Testing Slice
+Connect explanations to the existing Components lesson and distinguish familiar
+syntax from runtime behavior.
 
-Build one small Angular flow using a form, navigation, and an HTTP boundary.
-Explain validation, guard/interceptor responsibilities, error handling, and a
-focused test. Review weak topics from weeks 1-3 instead of adding cloud topics.
+### Week 3 - Reactive State and Collections
+
+| Allocation | Focus |
+| --- | --- |
+| Angular - 60% | Signals, `computed`, `effect`, RxJS boundaries, and subscription teardown |
+| Java/Spring - 30% | Java collections, `equals()`/`hashCode()`, Stream API, and a small Spring service example |
+| SQL/backend - 10% | Transaction and isolation fundamentals |
+
+Practice changed scenarios and failure cases rather than adding more APIs.
+
+### Week 4 - One Full-Stack Request Slice
+
+| Allocation | Focus |
+| --- | --- |
+| Angular - 60% | Forms, HTTP, Router, guards/interceptors, error handling, and focused testing |
+| Java/Spring - 30% | Java exceptions plus Spring REST request flow, validation, and global exception handling |
+| SQL/backend - 10% | HTTP failure semantics and introductory idempotency |
+
+Trace one small request from Angular to a conceptual Spring/database boundary,
+then review weak topics from weeks 1-3 instead of adding cloud topics.

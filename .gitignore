@@ -13,6 +13,41 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+# Local environment configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template
+!.env.*.template
+*.local
+!*.local.example
+!*.local.template
+
+# Credentials, private keys, and local secret stores
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+credentials.json
+service-account.json
+service-account-*.json
+secrets.json
+secrets.yml
+secrets.yaml
+!credentials.example.json
+!service-account.example.json
+!service-account-*.example.json
+!secrets.example.json
+!secrets.example.yml
+!secrets.example.yaml
+
 # Local IDE and operating-system files
 .idea/
 .vscode/*

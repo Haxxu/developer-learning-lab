@@ -1,14 +1,17 @@
 # Learning Context
 
-This file preserves the current learning context across PCs and Codex sessions. GitHub is the source of truth. Read it with `AGENTS.md` and `learning/progress.md` before continuing work.
+This file preserves **cross-session context**: durable decisions, known gaps,
+practice intent, relevant findings, and handoff notes. It does not own the
+learning lane's sequential position, interview review schedule, topic mastery,
+or completed session history. GitHub is the source of truth. Read it with
+`AGENTS.md` and `learning/progress.md` before continuing work.
 
 ## Current Focus
 
-- Current learning track: Angular.
-- Current topic: Components.
-- Current lesson: Lesson 01 - Components.
-- Current practice: Not started.
-- Interview-prep topic queued: Angular Injection Context.
+- Learning lane: continue the sequential Angular Components lesson; exact
+  position is in `learning/progress.md`.
+- Interview lane: recall Angular Injection Context independently; scheduling
+  is in `interview-prep/REVIEW_QUEUE.md`.
 
 ## What I Already Know
 

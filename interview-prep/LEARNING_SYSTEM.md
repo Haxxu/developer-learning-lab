@@ -16,6 +16,30 @@ Interview question
 The output of a study session is recall and application evidence, not a count
 of pages read.
 
+## Two Parallel Lanes
+
+- **Learning lane:** moves sequentially through documentation and lessons. It
+  currently studies Angular Components.
+- **Interview lane:** uses active recall for weak or recently encountered
+  topics. It currently targets Angular Injection Context.
+
+The two lanes can share examples and mental models, but they advance
+independently. Reviewing Injection Context does not imply that the Components
+lesson is complete or that the learning lane has skipped ahead.
+
+## Record Responsibilities
+
+| Record | Single responsibility | Do not store here |
+| --- | --- | --- |
+| `learning/progress.md` | Current sequential position of the learning lane | Interview queue, explanations, or session history |
+| `learning/context.md` | Durable cross-session decisions, gaps, practice context, findings, and handoff notes | Duplicated schedules, per-topic mastery, or transcripts |
+| `interview-prep/REVIEW_QUEUE.md` | Actionable interview recall: what is due, weak, or next | Full explanations or completed-session narratives |
+| Topic metadata | State, confidence, evidence, and review timing for that one topic | Global priorities or unrelated session results |
+| `interview-prep/SESSION_LOG.md` | Concise evidence and gaps from completed learning or mock-interview sessions | Planned work or unverified mastery |
+
+When information changes, update its owner and link to it elsewhere instead of
+copying the same mutable status into multiple files.
+
 ## Topic State
 
 - `New`: not yet studied or attempted from memory.

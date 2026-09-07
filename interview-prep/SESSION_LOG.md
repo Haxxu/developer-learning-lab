@@ -1,6 +1,9 @@
 # Session Log
 
-Record completed learning or mock-interview evidence, not chat transcripts.
+This file owns concise evidence and gaps from **completed** learning or
+mock-interview sessions. Planned work belongs in `REVIEW_QUEUE.md`; per-topic
+state, confidence, and review timing belong in that topic's metadata. Record
+outcomes, not chat transcripts.
 
 | Date | Session | Evidence | Gaps | Next action |
 | --- | --- | --- | --- | --- |

@@ -11,6 +11,16 @@ interview.
 - [Interview preparation dashboard](interview-prep/README.md)
 - [Angular practice project](angular/README.md)
 
+## Two Parallel Lanes
+
+| Lane | Purpose | Current focus | Source of truth |
+| --- | --- | --- | --- |
+| Learning | Study documentation and lessons sequentially | Angular Components | [`learning/progress.md`](learning/progress.md) |
+| Interview | Recall weak or recently encountered concepts | Angular Injection Context | [`interview-prep/REVIEW_QUEUE.md`](interview-prep/REVIEW_QUEUE.md) |
+
+The interview lane can revisit a later concept without moving or completing
+the learning lane.
+
 Angular is the primary learning track. Vue and Quasar are not learning tracks
 in this repository; they appear only as prior experience in the learner
 profile.

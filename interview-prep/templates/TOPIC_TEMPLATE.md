@@ -2,6 +2,10 @@
 
 ## Learning Metadata
 
+This metadata owns only this topic's state, confidence, evidence, and review
+timing. Keep English technical terminology even when explanations are written
+in Vietnamese.
+
 - State: New
 - Confidence: 0/5
 - Evidence: None yet
@@ -13,9 +17,14 @@
 
 [Question]
 
-## 30-Second Answer
+## 30-Second Answer - Vietnamese
 
-[Short answer in your own words]
+[Câu trả lời tiếng Việt; giữ nguyên English technical terminology quan trọng.]
+
+## 30-Second Answer - English
+
+[A natural English answer conveying the same technical meaning, not a script to
+memorize word for word.]
 
 ## Problem It Solves
 
@@ -27,7 +36,8 @@
 
 ## Deep Explanation
 
-[Mechanism, boundaries, timing, and trade-offs]
+[May be written in Vietnamese for depth and precision. Preserve English
+technical terms and explain mechanism, boundaries, timing, and trade-offs.]
 
 ## Minimal Correct Example
 
@@ -47,6 +57,9 @@
 
 ## Follow-Up Questions
 
+Keep questions in English when they also provide useful interview-language
+practice.
+
 1. Why?
 2. When would you choose another approach?
 3. What happens if a relevant boundary changes?
@@ -57,7 +70,9 @@
 
 ## My Answer Without Notes
 
-> Write here after closing the explanation.
+> Vietnamese answer:
+>
+> English answer:
 
 ## Connection to Real Projects
 

@@ -15,7 +15,16 @@
 What is an Angular injection context, and why does `inject()` work in some
 places but throw NG0203 in others?
 
-## 30-Second Answer
+## 30-Second Answer - Vietnamese
+
+Injection context là synchronous execution context nơi Angular biết injector
+nào sẽ resolve dependency token. Angular tạo context này khi khởi tạo class do
+DI quản lý, chạy field initializer, provider/token factory và một số functional
+API như guard. Vì vậy `inject()` dùng được trong field initializer nhưng không
+dùng được trong `ngOnInit()`. Khi thật sự cần, ta có thể chạy synchronous code
+với một injector cụ thể qua `runInInjectionContext()`.
+
+## 30-Second Answer - English
 
 An injection context is a synchronous execution context in which Angular knows
 which injector should resolve dependency tokens. Angular creates it while
@@ -28,10 +37,10 @@ When necessary, code can run synchronously with an explicit injector through
 
 ## Problem It Solves
 
-The standalone `inject()` function has no constructor parameter from which to
-infer where dependency resolution should begin. Angular needs a runtime answer
-to: "Which injector owns this request right now?" The injection context carries
-that answer for the current synchronous stack frame.
+Hàm `inject()` không có constructor parameter để suy ra dependency resolution
+nên bắt đầu từ đâu. Angular cần biết tại runtime: "injector nào đang sở hữu
+request này?" Injection context cung cấp câu trả lời đó trong synchronous stack
+frame hiện tại.
 
 ## Mental Model
 
@@ -45,34 +54,33 @@ injector --searches current scope, then eligible parents--> provider
 injection context --temporary synchronous execution frame--> current injector
 ```
 
-An injector is a resolver with scoped provider records. An injection context is
-the temporary execution condition that lets `inject()` access the current
-resolver. They are related, but they are not synonyms.
+Injector là resolver chứa các provider record theo scope. Injection context là
+điều kiện thực thi tạm thời cho phép `inject()` truy cập resolver hiện tại. Hai
+khái niệm liên quan nhưng không đồng nghĩa.
 
 ## Deep Explanation
 
-Angular establishes an injection context while it creates a component,
-directive, pipe, or injectable through DI. The class constructor body and field
-initializers execute during that creation, so `inject()` can resolve a token
-there. Provider `useFactory` functions, `InjectionToken` factories, and
-framework APIs documented to run in context are valid for the same reason.
+Angular thiết lập injection context khi tạo component, directive, pipe hoặc
+injectable thông qua DI. Constructor body và field initializer chạy trong quá
+trình đó, nên `inject()` có thể resolve token. Provider `useFactory`,
+`InjectionToken` factory và framework API được document là chạy trong context
+cũng hợp lệ vì cùng nguyên tắc.
 
-Lifecycle hooks and event handlers run later. Being a method on a component
-does not recreate the construction context, so a new `inject()` call there
-fails with NG0203. The dependency that was captured earlier remains usable;
-only the late attempt to call `inject()` is invalid.
+Lifecycle hook và event handler chạy sau construction. Việc một function là
+method của component không tái tạo construction context, nên gọi `inject()` mới
+tại đó sẽ gặp NG0203. Dependency đã capture trước đó vẫn dùng được; chỉ lần gọi
+`inject()` muộn là không hợp lệ.
 
-`runInInjectionContext(injector, callback)` temporarily supplies a chosen
-injector to synchronous code. It is not ambient async state: calls after an
-`await` or inside a later callback are outside that stack frame. Usually the
-simpler design is to inject dependencies during construction and pass them to
-ordinary functions.
+`runInInjectionContext(injector, callback)` tạm thời cung cấp injector đã chọn
+cho synchronous code. Nó không phải ambient async state: code sau `await` hoặc
+trong callback chạy muộn đã ra ngoài stack frame đó. Thiết kế đơn giản hơn
+thường là inject dependency lúc construction rồi truyền value vào function
+thông thường.
 
-Injection context answers when and from which current injector resolution may
-start. Provider scope answers where a provider record lives and therefore who
-shares an instance. A root provider is generally app-wide; a component provider
-creates an instance associated with that component instance and makes it
-available to the appropriate descendant injector tree.
+Injection context trả lời khi nào và từ current injector nào resolution có thể
+bắt đầu. Provider scope trả lời provider record nằm ở đâu và ai dùng chung một
+instance. Root provider thường dùng chung toàn application; component provider
+tạo instance gắn với component instance và descendant injector tree phù hợp.
 
 ## Minimal Correct Example
 
@@ -93,9 +101,8 @@ export class SaveButton {
 }
 ```
 
-The field initializer runs while Angular constructs `SaveButton`. The later
-event handler uses the already-resolved dependency; it does not call `inject()`
-again.
+Field initializer chạy khi Angular tạo `SaveButton`. Event handler chạy sau chỉ
+dùng dependency đã resolve; nó không gọi lại `inject()`.
 
 ## Incorrect Example
 
@@ -112,8 +119,8 @@ export class Broken implements OnInit {
 }
 ```
 
-`ngOnInit()` executes after construction, when that construction-time injection
-context is no longer active.
+`ngOnInit()` chạy sau construction, khi construction-time injection context đã
+không còn active.
 
 ## Common Mistakes
 
@@ -127,6 +134,8 @@ context is no longer active.
   and lifetime behavior.
 
 ## Follow-Up Questions
+
+Các câu hỏi giữ bằng English để luyện interview language cùng technical depth.
 
 1. Why can a functional route guard call `inject()`?
 2. Does moving the same call into a helper function preserve the context? Under
@@ -168,7 +177,9 @@ the implementation but not provide the completed solution unless requested.
 
 ## My Answer Without Notes
 
-> Write a 30-90 second answer here after closing this note.
+> Vietnamese answer:
+>
+> English answer:
 
 ## Connection to Real Projects
 

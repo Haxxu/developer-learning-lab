@@ -33,6 +33,17 @@ Keep both files concise. Do not store chat transcripts, secrets, credentials, ma
 - Prefer official documentation for version-sensitive framework and API facts.
 - Do not add dependencies, commit, or push unless explicitly requested.
 
+## Parallel Learning Lanes
+
+- **Learning lane:** sequential study of official documentation and lessons.
+  Its current position is Angular Components and is tracked only in
+  `learning/progress.md`.
+- **Interview lane:** active recall selected from weak or recently encountered
+  topics. Its current focus is Angular Injection Context and is scheduled in
+  `interview-prep/REVIEW_QUEUE.md`.
+- The lanes may reinforce each other, but interview priority must not silently
+  replace the sequential learning position.
+
 ## Before Creating a Lesson
 
 1. Read `interview-prep/PROFILE.md`, `interview-prep/ROADMAP.md`, and

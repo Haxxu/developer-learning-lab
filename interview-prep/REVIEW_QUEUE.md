@@ -1,5 +1,9 @@
 # Review Queue
 
+This file owns the **interview lane's actionable recall queue**: topics that are
+due, weak, or next. Topic explanations and mastery evidence stay in the topic
+note; completed session evidence stays in `SESSION_LOG.md`.
+
 Use calendar dates only after a first successful recall establishes the review
 sequence. Do not award confidence for reading or recognition.
 
