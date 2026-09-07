@@ -14,16 +14,39 @@ This roadmap is priority-driven, not an obligation to study every item at once.
 
 ## Priority 1 - Angular
 
-1. Components and component communication.
-2. Dependency Injection, injector hierarchy, provider scope, and injection
-   context.
-3. Lifecycle and render lifecycle; change detection.
-4. Signals, `computed`, and `effect`.
-5. RxJS, Observable, and subscription management.
-6. Reactive Forms.
-7. Router, guards, HTTP interceptors, and error handling.
-8. Performance and testing.
-9. Angular architecture and feature boundaries.
+### Phase 1 - Components and Templates
+
+1. Component anatomy and component tree.
+2. Templates and binding.
+3. Parent-child communication.
+4. Template control flow.
+
+### Phase 2 - Component Runtime and State
+
+1. Component state.
+2. Signals and computed state.
+3. Change detection.
+4. Lifecycle and render lifecycle.
+
+### Phase 3 - Services and Dependency Injection
+
+1. Services and Dependency Injection.
+2. Providers and injector hierarchy.
+3. Provider scope and service lifetime.
+4. Injection Context.
+
+### Phase 4 - Application Flows
+
+1. Observable and RxJS.
+2. Forms.
+3. Router.
+4. HTTP and interceptors.
+
+### Phase 5 - Production Readiness
+
+1. Architecture.
+2. Performance.
+3. Testing.
 
 ## Priority 2 - JavaScript and TypeScript
 
@@ -64,47 +87,48 @@ Boot, and 10% for SQL or backend fundamentals. These are directional ratios,
 not a rigid hourly schedule. Review work may move between days while preserving
 the overall balance.
 
-### Week 1 - Dependency Injection Across Frameworks
+### Week 1 - Component Anatomy and Templates
 
 | Allocation | Focus |
 | --- | --- |
-| Angular - 60% | Dependency, provider, injector resolution, injection context, `inject()`, and provider scope |
-| Java/Spring - 30% | Spring IoC container, constructor injection, bean definitions, and a comparison with Angular DI |
-| SQL/backend - 10% | Object/request lifetime as a backend boundary and why scope matters |
+| Angular - 60% | Component anatomy, component tree, templates, interpolation, property/event binding, and template control flow |
+| Java/Spring - 30% | Java classes, objects, interfaces, and a high-level Spring application map without starting Angular DI |
+| SQL/backend - 10% | HTTP request/response fundamentals and the boundary between UI and API |
 
-Compare the shared inversion-of-control goal while keeping implementation terms
-distinct: Angular injector/provider and Spring container/bean. The existing
-Injection Context task remains interview-lane work, not completion of the
-Components lesson.
+Start Lesson 01 Components in both lanes. Use the ProductList/ProductCard
+exercise to explain a component tree, data flowing down, and events flowing
+up. Injection Context remains a Phase 3 backlog question, not this week's
+lesson.
 
-### Week 2 - Components, Lifecycle, and Object Design
+### Week 2 - Component Communication and State
 
 | Allocation | Focus |
 | --- | --- |
-| Angular - 60% | Component communication, lifecycle hooks, render lifecycle, and change detection |
-| Java/Spring - 30% | Java OOP/interfaces plus Spring bean scope and lifecycle |
+| Angular - 60% | Parent-child communication, template control flow, component state, and an introduction to signals/computed state |
+| Java/Spring - 30% | Java OOP, encapsulation, and collections foundations |
 | SQL/backend - 10% | Join fundamentals and reading a small relational data flow |
 
-Connect explanations to the existing Components lesson and distinguish familiar
-syntax from runtime behavior.
+Finish Phase 1 before using Phase 2 state concepts to explain the same
+component tree.
 
-### Week 3 - Reactive State and Collections
+### Week 3 - Component Runtime
 
 | Allocation | Focus |
 | --- | --- |
-| Angular - 60% | Signals, `computed`, `effect`, RxJS boundaries, and subscription teardown |
-| Java/Spring - 30% | Java collections, `equals()`/`hashCode()`, Stream API, and a small Spring service example |
+| Angular - 60% | Signals/computed state, change detection, lifecycle, and render lifecycle |
+| Java/Spring - 30% | Java collections, `equals()`/`hashCode()`, and Stream API |
 | SQL/backend - 10% | Transaction and isolation fundamentals |
 
-Practice changed scenarios and failure cases rather than adding more APIs.
+Practice state changes and render timing before introducing services or RxJS.
 
-### Week 4 - One Full-Stack Request Slice
+### Week 4 - Enter Services and DI
 
 | Allocation | Focus |
 | --- | --- |
-| Angular - 60% | Forms, HTTP, Router, guards/interceptors, error handling, and focused testing |
-| Java/Spring - 30% | Java exceptions plus Spring REST request flow, validation, and global exception handling |
+| Angular - 60% | Services, Dependency Injection, providers, injector hierarchy, and provider scope |
+| Java/Spring - 30% | Spring IoC/DI, beans, component scanning, and bean scope comparison |
 | SQL/backend - 10% | HTTP failure semantics and introductory idempotency |
 
-Trace one small request from Angular to a conceptual Spring/database boundary,
-then review weak topics from weeks 1-3 instead of adding cloud topics.
+Use Injection Context as an encountered interview question only after the Phase
+3 foundations are established. Do not introduce RxJS, forms, router, or HTTP
+interceptors before Phase 4.

@@ -6,7 +6,8 @@ mock interviews. It is not a collection of copied documentation.
 ## Current Focus
 
 - Primary track: Angular
-- First interview topic: [Injection Context](angular/injection-context.md)
+- Current interview focus: [Lesson 01 - Components](../learning/lessons/angular/01-components.md)
+- Encountered-question backlog: [Injection Context](angular/injection-context.md)
 - Current review work: [Review Queue](REVIEW_QUEUE.md)
 - Four-week direction: [Roadmap](ROADMAP.md#first-four-weeks)
 

@@ -10,8 +10,9 @@ or completed session history. GitHub is the source of truth. Read it with
 
 - Learning lane: continue the sequential Angular Components lesson; exact
   position is in `learning/progress.md`.
-- Interview lane: recall Angular Injection Context independently; scheduling
-  is in `interview-prep/REVIEW_QUEUE.md`.
+- Interview lane: use Angular Components for active recall; Angular Injection
+  Context remains an encountered question in the backlog. Scheduling is in
+  `interview-prep/REVIEW_QUEUE.md`.
 
 ## What I Already Know
 
@@ -48,7 +49,8 @@ or completed session history. GitHub is the source of truth. Read it with
 ## Next Steps
 
 - Study Lesson 01 and start Practice 01.
-- Begin the first interview-prep session with `interview-prep/angular/injection-context.md` without starting a mock interview.
+- Begin the first learning and interview-prep session with Lesson 01
+  Components. Keep Injection Context as a Phase 3 backlog topic.
 
 ## AI Handoff Notes
 

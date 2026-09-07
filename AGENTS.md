@@ -39,15 +39,17 @@ Keep both files concise. Do not store chat transcripts, secrets, credentials, ma
   Its current position is Angular Components and is tracked only in
   `learning/progress.md`.
 - **Interview lane:** active recall selected from weak or recently encountered
-  topics. Its current focus is Angular Injection Context and is scheduled in
+  topics. Its current focus is Angular Components; Angular Injection Context is
+  an encountered question in the backlog. Both are scheduled in
   `interview-prep/REVIEW_QUEUE.md`.
 - The lanes may reinforce each other, but interview priority must not silently
   replace the sequential learning position.
 
 ## Before Creating a Lesson
 
-1. Read `interview-prep/PROFILE.md`, `interview-prep/ROADMAP.md`, and
-   `interview-prep/REVIEW_QUEUE.md`.
+1. Read `interview-prep/PROFILE.md`, `interview-prep/ROADMAP.md`,
+   `interview-prep/REVIEW_QUEUE.md`, and `interview-prep/angular/MASTER_INDEX.md`
+   before Angular study.
 2. Explain the problem before introducing the concept.
 3. Do not assume the learner is completely new to software development.
 4. Create a skeleton and exercise, but do not solve the exercise unless asked.
@@ -55,6 +57,10 @@ Keep both files concise. Do not store chat transcripts, secrets, credentials, ma
    and explain.
 6. Connect the concept to current code or real project experience when useful.
 7. Update the review queue after a topic is completed.
+8. Use Vietnamese explanations by default while retaining English technical
+   terms. Use English only when specifically practicing an interview answer.
+9. Update review evidence only after an actual learner response or completed
+   exercise.
 
 ## During a Mock Interview
 

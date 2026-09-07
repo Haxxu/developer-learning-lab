@@ -7,22 +7,40 @@ note; completed session evidence stays in `SESSION_LOG.md`.
 Use calendar dates only after a first successful recall establishes the review
 sequence. Do not award confidence for reading or recognition.
 
-## Today
+## Current Interview Focus
 
 | Topic | State | Confidence | Task | Next review |
 | --- | --- | ---: | --- | --- |
-| [Angular Injection Context](angular/injection-context.md) | New | 1/5 | Answer diagnostics without notes, study the note, then implement the proposed exercise | Set after first recall |
+| [Components and Templates batch](angular/components/README.md) | Not started | Not assessed | Read four notes in learning order, answer bank 01 without notes, then plan Practice 01 | Set after first recall |
 
-## This Week
+## Current Focus Tasks
 
-- Complete the Injection Context mini exercise in the Angular project.
-- Give a 30-second explanation without notes.
-- Compare a root provider with a component-scoped provider.
-- After the first successful recall, schedule +1 and +3 day reviews.
+- Read the four current notes in `interview-prep/angular/` before planning code.
+- Explain component tree, binding, data-down/events-up, `@if`/`@for` and `track`.
+- Use ProductList/ProductCard only as a requirements exercise; do not implement it.
+- After the first successful recall, schedule the Components review sequence.
 
-## Diagnostic Questions
+## Components Interview Questions
 
 Answer these before reading the topic note:
+
+1. What problem does an Angular component solve compared with putting all UI in
+   one template?
+2. Explain the relationship between a component class, metadata, template,
+   host element, and view.
+3. How would you pass product data from ProductList to ProductCard, and how
+   would the card notify its parent about a user action?
+4. When would you use interpolation, property binding, and event binding?
+5. Why should the parent own the product collection rather than each card?
+6. What does `@for` improve over manually repeating markup?
+
+## Encountered-Question Backlog
+
+| Topic | State | Confidence | Why it is deferred | Next action |
+| --- | --- | ---: | --- | --- |
+| [Angular Injection Context](angular/injection-context.md) | New | 1/5 | It is a real encountered knowledge gap, but depends on Phase 3 DI foundations | Keep its note and exercise unchanged; activate after services, providers, and scope |
+
+### Injection Context Questions to Revisit
 
 1. What problem does Dependency Injection solve, beyond shortening object
    construction syntax?
@@ -34,9 +52,10 @@ Answer these before reading the topic note:
 
 ## Weak Topics
 
-- Injection context versus injector: unassessed.
-- Provider scope and instance lifetime: unassessed.
-- Injection timing and NG0203 failure: unassessed.
+- Angular Components: not yet assessed.
+- Injection context versus injector: encountered; deferred to Phase 3.
+- Provider scope and instance lifetime: encountered; deferred to Phase 3.
+- Injection timing and NG0203 failure: encountered; deferred to Phase 3.
 
 ## Review History
 

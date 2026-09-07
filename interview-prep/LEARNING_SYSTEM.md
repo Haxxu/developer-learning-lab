@@ -21,11 +21,12 @@ of pages read.
 - **Learning lane:** moves sequentially through documentation and lessons. It
   currently studies Angular Components.
 - **Interview lane:** uses active recall for weak or recently encountered
-  topics. It currently targets Angular Injection Context.
+  topics. It currently targets Angular Components. Angular Injection Context
+  remains an encountered question in the interview backlog until Phase 3.
 
 The two lanes can share examples and mental models, but they advance
-independently. Reviewing Injection Context does not imply that the Components
-lesson is complete or that the learning lane has skipped ahead.
+independently. An encountered Injection Context question does not imply that
+the Components lesson is complete or that the learning lane has skipped ahead.
 
 ## Record Responsibilities
 
