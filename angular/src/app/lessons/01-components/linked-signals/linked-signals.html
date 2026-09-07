@@ -1,0 +1,14 @@
+{{ selectedOption() | json }}
+
+<div>
+  <ul>
+    <li>
+      <button type="button" (click)="changeShipping(0)">Change 0</button>
+    </li>
+    <li>
+      <button type="button" (click)="changeShipping(1)">Change 1</button>
+    </li>
+  </ul>
+
+  <button type="button" (click)="changeOptions()">Change shipping</button>
+</div>

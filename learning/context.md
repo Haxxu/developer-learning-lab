@@ -8,6 +8,7 @@ This file preserves the current learning context across PCs and Codex sessions. 
 - Current topic: Components.
 - Current lesson: Lesson 01 - Components.
 - Current practice: Not started.
+- Interview-prep topic queued: Angular Injection Context.
 
 ## What I Already Know
 
@@ -27,6 +28,8 @@ This file preserves the current learning context across PCs and Codex sessions. 
 - Keep learning context concise and portable in this file; GitHub is the source of truth.
 - Do not duplicate information already clearly documented in `learning/progress.md`.
 - Do not store full chat transcripts, secrets, credentials, machine-specific paths, private environment details, or unfinished generated solutions.
+- Keep Angular as the active framework learning track. Record Vue/Quasar only as prior experience; do not create lessons or projects for them.
+- Use `interview-prep/` for active recall, spaced repetition, and mock-interview evidence.
 
 ## Current Practice Context
 
@@ -42,9 +45,11 @@ This file preserves the current learning context across PCs and Codex sessions. 
 ## Next Steps
 
 - Study Lesson 01 and start Practice 01.
+- Begin the first interview-prep session with `interview-prep/angular/injection-context.md` without starting a mock interview.
 
 ## AI Handoff Notes
 
-- Lesson skeleton: `angular-relearn/src/app/lessons/01-components/`.
-- Route: `/lessons/components`.
+- Angular project: `angular/` (the working tree currently reflects a rename from `angular-relearn/`; preserve it).
+- Lesson skeleton: `angular/src/app/lessons/01-components/`.
+- Route: `/lessons/components-01`.
 - Start by reading `AGENTS.md`, `learning/progress.md`, and this file.

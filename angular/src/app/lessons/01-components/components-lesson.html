@@ -1,0 +1,46 @@
+<div>
+  <div>
+    email<input type="email" [formField]="loginForm.email" />
+
+    @if (loginForm().touched() && loginForm.email().invalid()) {
+      <ul class="error-list">
+        @for (error of loginForm.email().errors(); track error) {
+          <li>{{ error.message }}</li>
+        }
+      </ul>
+    }
+  </div>
+  <div>password<input type="password" [formField]="loginForm.password" /></div>
+  <div>
+    <label>
+      <input type="checkbox" [formField]="loginForm.agreeToTerms" />
+      I agree to the terms
+    </label>
+  </div>
+  <div>
+    <label>
+      <input type="radio" value="free" [formField]="loginForm.plan" />
+      Free
+    </label>
+    <label>
+      <input type="radio" value="premium" [formField]="loginForm.plan" />
+      Premium
+    </label>
+  </div>
+
+  <button (click)="onSubmit($event)">submit</button>
+</div>
+
+<div>
+  <!-- Render values that update automatically as user types -->
+  <p>Form value: {{ loginForm().value() | json }}</p>
+  <p>Email: {{ loginForm.email().value() }}</p>
+</div>
+<br />
+@for (i of Array(200); track $index) {
+  <span>-</span>
+}
+
+<div>
+  <app-linked-signals />
+</div>
