@@ -11,7 +11,7 @@ sequence. Do not award confidence for reading or recognition.
 
 | Topic | State | Confidence | Task | Next review |
 | --- | --- | ---: | --- | --- |
-| [Components and Templates batch](angular/components/README.md) | Not started | Not assessed | Read four notes in learning order, answer bank 01 without notes, then plan Practice 01 | Set after first recall |
+| [Components and Templates batch](angular/components/README.md) | Started | 3/5 | Rehearse selector-host-view and component tree in one 30-second answer, then continue the four notes in learning order | Not scheduled; final recall still incomplete |
 
 ## Current Focus Tasks
 
@@ -52,7 +52,7 @@ Answer these before reading the topic note:
 
 ## Weak Topics
 
-- Angular Components: not yet assessed.
+- Angular Components: component anatomy assessed at 3/5; selector-host-view and root-to-child component tree still need fluent recall.
 - Injection context versus injector: encountered; deferred to Phase 3.
 - Provider scope and instance lifetime: encountered; deferred to Phase 3.
 - Injection timing and NG0203 failure: encountered; deferred to Phase 3.
@@ -63,3 +63,4 @@ Add one short row only after an actual recall attempt.
 
 | Date | Topic | Result/evidence | Confidence | Next review |
 | --- | --- | --- | ---: | --- |
+| 2026-09-11 | Component anatomy and tree | Improved component definition to class plus `@Component` metadata with selector/template/styles/imports; still omitted selector-to-host rendering and component tree in the final summary | 3/5 | Rehearse before scheduling |

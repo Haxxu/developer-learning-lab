@@ -2,10 +2,10 @@
 
 ## Learning Metadata
 
-- State: New
-- Confidence: Not assessed
-- Evidence: None yet
-- First studied: Not started
+- State: Started
+- Confidence: 3/5
+- Evidence: 2026-09-11 recall improved component definition to class plus `@Component` metadata; still needs selector-host-view and component tree in one fluent answer.
+- First studied: 2026-09-11
 - Review sequence: +1, +3, +7, +14, +30 days after first successful recall
 - Next review: Not scheduled
 
@@ -41,6 +41,15 @@ selector và template. Selector tạo host element, template render component vi
 bên trong host, và standalone `imports` khai báo template dependency. Khi các
 component lồng nhau, chúng tạo component tree; tree này giúp đặt ownership của
 state và communication boundary rõ ràng.
+
+## Daily Recall Version - Vietnamese
+
+Component là một UI building block trong Angular, gồm một class để giữ
+state/logic và `@Component` metadata để Angular biết selector, template, styles,
+và imports. Selector giúp Angular tìm host element trong template; sau đó
+Angular tạo component instance và render template thành component view bên trong
+host đó. Angular app là component tree vì bắt đầu từ root component, rồi phân
+nhánh thành các child components.
 
 ## 30-Second Answer - English
 
@@ -114,3 +123,4 @@ exercise.
 
 | Date | Recall evidence | Gap | Confidence | Next review |
 | --- | --- | --- | ---: | --- |
+| 2026-09-11 | Explained component as class plus `@Component` metadata with selector/template/styles/imports. | Need to include selector-to-host rendering and root-to-child component tree fluently. | 3/5 | Rehearse before scheduling |

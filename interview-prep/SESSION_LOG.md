@@ -7,6 +7,7 @@ outcomes, not chat transcripts.
 
 | Date | Session | Evidence | Gaps | Next action |
 | --- | --- | --- | --- | --- |
+| 2026-09-11 | Angular Phase 1, Session 1: component anatomy and tree | Improved the definition: a component is part of an Angular app with a class plus `@Component` metadata such as selector, template, styles, and imports. Scores: correctness 3/5, depth 2/5, clarity 3/5, practical example 1/5. | Final summary still omitted selector-to-host rendering, component view, and the root-to-child component tree. | Rehearse one 30-second Vietnamese explanation covering all three ideas; then continue Lesson 01. |
 
 ## Entry Rules
 

@@ -6,4 +6,4 @@ recall work belongs in `interview-prep/REVIEW_QUEUE.md`.
 
 - Current Track: Angular
 - Current Lesson: Lesson 01 - Components
-- Current Practice: Not started
+- Current Practice: Session 1 diagnostic completed; Practice 01 not started
