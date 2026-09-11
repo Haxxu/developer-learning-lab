@@ -24,10 +24,12 @@ or completed session history. GitHub is the source of truth. Read it with
 
 - Component anatomy: make the selector-to-host-to-view explanation more fluent and connect it to current Lesson 01 code.
 - Component tree: add concrete examples from the current app when explaining the root-to-child hierarchy.
+- Template binding: distinguish interpolation, property binding, attribute binding, and event binding by data-flow direction and target.
 
 ## Weak Points
 
 - Need more fluent wording and one practical example when giving a 30-second component anatomy/tree answer.
+- Template binding: property binding should be described as class/state to DOM property or child input; attribute binding should be described as HTML/ARIA attribute binding.
 
 ## Decisions
 
@@ -50,7 +52,7 @@ or completed session history. GitHub is the source of truth. Read it with
 
 ## Next Steps
 
-- Continue Lesson 01 with Template binding.
+- Rehearse Template binding with one code example that includes `{{ }}`, `[property]`, `[attr.name]`, and `(event)`.
 - Review component anatomy/tree again on 2026-09-13; do not implement Practice 01 yet.
 
 ## AI Handoff Notes

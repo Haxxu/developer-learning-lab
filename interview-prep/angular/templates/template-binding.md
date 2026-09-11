@@ -2,10 +2,10 @@
 
 ## Learning Metadata
 
-- State: New
-- Confidence: Not assessed
-- Evidence: None yet
-- First studied: Not started
+- State: Started
+- Confidence: 3/5
+- Evidence: 2026-09-12 recall explained interpolation and event binding direction, but still confused property binding with child input only and attribute binding with nested object/property ideas.
+- First studied: 2026-09-12
 - Review sequence: +1, +3, +7, +14, +30 days after first successful recall
 - Next review: Not scheduled
 
@@ -96,3 +96,4 @@ The current lesson template already uses `[formField]`, `@if`, `@for`, and
 
 | Date | Recall evidence | Gap | Confidence | Next review |
 | --- | --- | --- | ---: | --- |
+| 2026-09-12 | Explained interpolation as text rendering and event binding as browser/child event handling. | Clarify that property binding targets DOM properties or child inputs, and attribute binding targets HTML/ARIA attributes when property binding is not the right target. | 3/5 | Rehearse before scheduling |
