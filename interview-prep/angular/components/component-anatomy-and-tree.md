@@ -3,11 +3,11 @@
 ## Learning Metadata
 
 - State: Started
-- Confidence: 3/5
-- Evidence: 2026-09-11 recall improved component definition to class plus `@Component` metadata; still needs selector-host-view and component tree in one fluent answer.
+- Confidence: 4/5
+- Evidence: 2026-09-12 recall connected class, `@Component` metadata, selector, host element, component view, and root-to-child component tree.
 - First studied: 2026-09-11
 - Review sequence: +1, +3, +7, +14, +30 days after first successful recall
-- Next review: Not scheduled
+- Next review: 2026-09-13
 
 ## Core Question
 
@@ -44,12 +44,12 @@ state và communication boundary rõ ràng.
 
 ## Daily Recall Version - Vietnamese
 
-Component là một UI building block trong Angular, gồm một class để giữ
-state/logic và `@Component` metadata để Angular biết selector, template, styles,
-và imports. Selector giúp Angular tìm host element trong template; sau đó
-Angular tạo component instance và render template thành component view bên trong
-host đó. Angular app là component tree vì bắt đầu từ root component, rồi phân
-nhánh thành các child components.
+Angular component là một UI building block trong Angular. Nó gồm một class để
+chứa state/logic và `@Component` decorator để khai báo metadata như selector,
+template, styles, và imports. Selector giúp Angular tìm host element trong
+template; sau đó Angular tạo component instance và render template thành
+component view bên trong host element đó. Angular app được xem như một component
+tree vì nó bắt đầu từ root component, rồi phân nhánh xuống các child components.
 
 ## 30-Second Answer - English
 
@@ -124,3 +124,4 @@ exercise.
 | Date | Recall evidence | Gap | Confidence | Next review |
 | --- | --- | --- | ---: | --- |
 | 2026-09-11 | Explained component as class plus `@Component` metadata with selector/template/styles/imports. | Need to include selector-to-host rendering and root-to-child component tree fluently. | 3/5 | Rehearse before scheduling |
+| 2026-09-12 | Recalled component class plus metadata, selector finding host element, component instance rendering view inside host, and root-to-child component tree. | Improve fluency and add a concrete Lesson 01 example. | 4/5 | 2026-09-13 |

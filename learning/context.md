@@ -17,17 +17,17 @@ or completed session history. GitHub is the source of truth. Read it with
 ## What I Already Know
 
 - Important concepts I am comfortable with: Components contribute to a page UI; a component combines a class with `@Component` metadata such as selector, template, styles, and imports.
+- Recent successful recall: Component anatomy/tree was recalled on 2026-09-12 with selector-to-host rendering and root-to-child component tree included.
 - Previous experience relevant to the current track: Not recorded yet.
 
 ## What I Am Relearning
 
-- Component anatomy: connect selector to the host element and explain how the template becomes the component view.
-- Component tree: express the root-to-child hierarchy beyond a DOM-only description.
+- Component anatomy: make the selector-to-host-to-view explanation more fluent and connect it to current Lesson 01 code.
+- Component tree: add concrete examples from the current app when explaining the root-to-child hierarchy.
 
 ## Weak Points
 
-- Need a concrete explanation of how a selector identifies a host and how the template renders its view inside it.
-- Need to include the component tree/root-to-child idea when giving a 30-second summary.
+- Need more fluent wording and one practical example when giving a 30-second component anatomy/tree answer.
 
 ## Decisions
 
@@ -50,8 +50,8 @@ or completed session history. GitHub is the source of truth. Read it with
 
 ## Next Steps
 
-- Rehearse a 30-second Vietnamese explanation that includes component anatomy, selector-to-host rendering, and the component tree.
-- Continue Lesson 01 with template binding only after this explanation is clear; do not implement Practice 01 yet.
+- Continue Lesson 01 with Template binding.
+- Review component anatomy/tree again on 2026-09-13; do not implement Practice 01 yet.
 
 ## AI Handoff Notes
 
